@@ -1,6 +1,3 @@
-
-<sub>INDEPENDENT DEVELOPMENT & DIGITAL PRODUCTS</sub>
-
 # codebytaaron.
 
 Websites, AI-powered applications, and digital products built to solve real problems.
